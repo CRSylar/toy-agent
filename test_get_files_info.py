@@ -1,0 +1,17 @@
+from functions.get_files_info import get_files_info
+
+print("Result for current directory:")
+info = get_files_info("calculator", ".")
+print(info)
+print("\n")
+info = get_files_info("calculator", "pkg")
+print("Result for 'pkg' directory:")
+print(info)
+print("\n")
+info = get_files_info("calculator", "/bin")
+print("Result for '/bin' directory:")
+print(info)
+print("\n")
+info = get_files_info("calculator", "../")
+print("Result for '../' directory:")
+print(info)
